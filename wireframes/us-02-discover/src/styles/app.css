@@ -1,0 +1,118 @@
+/* Vue Global 业务样式写这里；不要修改 framework/styles/prototype.css。 */
+
+.wf-vue-screen-host {
+  width: 100%;
+  min-height: 100%;
+}
+
+.wf-vue-loading {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 24px;
+  border: 0;
+  color: var(--wf-500, #737373);
+  font: 14px/1.4 system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.02em;
+  background: var(--board-bg, #f0f1f3);
+}
+
+.wf-vue-loading::before {
+  content: "";
+  width: 28px;
+  height: 28px;
+  border: 2px solid var(--wf-200, #d9d9d9);
+  border-top-color: var(--wf-700, #3d3d3d);
+  border-radius: 50%;
+  animation: wf-vue-loading-spin 0.75s linear infinite;
+}
+
+@keyframes wf-vue-loading-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* US-02 发现列表业务样式（灰阶线框） */
+
+.discover-page__guest-hint {
+  margin: 0;
+  color: var(--wf-500, #737373);
+  font-size: 12px;
+}
+
+.discover-page__card-name {
+  margin: 0;
+  font-size: 16px;
+}
+
+.discover-page__card-time {
+  color: var(--wf-500, #737373);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.discover-page__card-summary {
+  margin: 0;
+  font-size: 13px;
+}
+
+.discover-page__card-address {
+  margin: 0;
+  color: var(--wf-500, #737373);
+  font-size: 12px;
+}
+
+.discover-empty-page__hint {
+  margin: 0;
+  color: var(--wf-500, #737373);
+  font-size: 12px;
+  text-align: center;
+}
+
+.discover-loading-page__bar {
+  height: 12px;
+  border-radius: 6px;
+  background: var(--wf-200, #d9d9d9);
+}
+
+.discover-loading-page__bar--title {
+  width: 55%;
+  height: 16px;
+}
+
+.discover-loading-page__bar--line {
+  width: 90%;
+}
+
+.discover-loading-page__bar--short {
+  width: 40%;
+}
+
+.discover-loading-page__hint {
+  margin: 4px 0 0;
+  color: var(--wf-500, #737373);
+  font-size: 12px;
+  text-align: center;
+}
+
+.discover-error-page__body {
+  padding: 48px 0;
+}
+
+.discover-error-page__title {
+  margin: 0;
+}
+
+.discover-error-page__reason {
+  margin: 0;
+  color: var(--wf-500, #737373);
+  font-size: 13px;
+  text-align: center;
+}
