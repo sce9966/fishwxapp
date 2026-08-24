@@ -8,9 +8,10 @@
  * 全局底部导航外壳：发现 / 发布 / 我的。
  * 信息架构与 US-01（AIL-93）、US-03（AIL-95）对齐，全应用唯一一套底栏；
  * 「发现」为默认首页（entry），选中态由当前 screen id 决定。
+ * computed / useScreenId 必须从 defineComponent 的 factory 参数取得，不可从 WireframeVue 顶层解构。
  */
-(function defineDiscoverShell({ defineComponent, computed }) {
-  defineComponent('WfDiscoverShell', ({ useScreenId }) => ({
+(function defineDiscoverShell({ defineComponent }) {
+  defineComponent('WfDiscoverShell', ({ useScreenId, computed }) => ({
     props: {
       /**
        * 强制选中的 Tab（传 tab 的 to 值）。
