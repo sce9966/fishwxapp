@@ -26,9 +26,9 @@
     },
     {
       id: 'publish-guard',
-      title: '发布（未登录公共页）',
-      description: '未登录态发布公共页：任意未登录入口点「发布」均进入此页，引导登录',
-      links: ['login-phone', 'discover-guest', 'profile-guest'],
+      title: '发布（未登录状态页）',
+      description: '未登录态公共页：居中无边框引导登录，无底部 Tab',
+      links: ['login-phone', 'discover-guest'],
       edgeCases: ['统一未登录拦截入口'],
     },
     {

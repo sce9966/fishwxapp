@@ -84,26 +84,40 @@
   font-size: 12px;
 }
 
-/* 发布拦截：未登录公共页 */
-.publish-guard__title,
-.publish-guard__prompt-title {
-  margin: 0;
+/* 发布：未登录状态页（无边框，居中） */
+.publish-guard__page {
+  background: transparent;
 }
 
-.publish-guard__subtitle,
-.publish-guard__prompt-text,
-.publish-guard__note {
-  color: var(--wf-500, #737373);
-  font-size: 13px;
+.publish-guard__prompt {
+  width: 100%;
+  max-width: 320px;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+}
+
+.publish-guard__prompt-title {
+  margin: 0;
   text-align: center;
 }
 
-.publish-guard__note {
-  text-align: left;
+.publish-guard__prompt-text {
+  color: var(--wf-500, #737373);
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
 }
 
-.publish-guard__prompt-text {
-  text-align: left;
+.publish-guard__prompt-actions {
+  width: 100%;
+}
+
+.publish-guard__go-login,
+.publish-guard__browse {
+  width: 100%;
+  text-align: center;
 }
 
 /* 个人区 */
