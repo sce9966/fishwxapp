@@ -73,9 +73,7 @@ WireframeVue.defineScreen('publish-return', ({ onMounted, onUnmounted, ref }) =>
             <WfImagePlaceholder :width="72" :height="72" :border-radius="8"></WfImagePlaceholder>
           </WfRow>
         </WfFormField>
-        <WfCell id="publish-return-location" class="publish-return__location" title="位置" subtitle="已选：青龙湖公园东门内 200 米">
-          <WfBadge>已选点</WfBadge>
-        </WfCell>
+        <WfCell id="publish-return-location" class="publish-return__location" title="位置" subtitle="已选：青龙湖公园东门内 200 米"></WfCell>
         <WfButton id="publish-return-submit" class="publish-return__submit" variant="primary" @click="submit">
           提交发布
         </WfButton>

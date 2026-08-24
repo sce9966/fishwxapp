@@ -72,7 +72,6 @@
 }
 
 .login-phone__slogan,
-.login-phone__sent-to,
 .login-phone__note,
 .profile-guest__note,
 .profile-guest__hint {
@@ -80,14 +79,19 @@
   font-size: 13px;
 }
 
-/* 发布拦截：不可用表单视觉 */
+.login-phone__agree-error {
+  color: var(--wf-700, #3d3d3d);
+  font-size: 12px;
+}
+
+/* 发布拦截：页面内提示 + 不可用表单视觉 */
+.publish-guard__prompt-title {
+  margin: 0;
+}
+
 .publish-guard__form.is-disabled {
   opacity: 0.45;
   pointer-events: none;
-}
-
-.publish-guard__reopen {
-  align-self: center;
 }
 
 /* 个人区 */
@@ -101,6 +105,12 @@
 .profile-loggedin__exited-text {
   color: var(--wf-500, #737373);
   font-size: 13px;
+}
+
+/* 已登录个人区：页面占满高度，退出登录沉底 */
+.profile-loggedin__page {
+  box-sizing: border-box;
+  min-height: 100%;
 }
 
 /* 退出登录：底部居中占满一行 */

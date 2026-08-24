@@ -27,16 +27,16 @@
     {
       id: 'publish-guard',
       title: '发布拦截（未登录）',
-      description: '未登录点发布：表单可见但不可用，弹层引导登录',
+      description: '未登录点发布：页面内提示引导登录，表单可见但不可用',
       links: ['login-phone', 'discover-guest'],
-      edgeCases: ['拦截弹层可关闭，关闭后表单仍不可提交'],
+      edgeCases: ['页面内提示，表单不可提交'],
     },
     {
       id: 'login-phone',
-      title: '登录（手机号 + 验证码）',
-      description: '手机号与验证码同页：获取验证码后展开验证码区；空/错/加载/重发态',
+      title: '登录（微信快捷登录）',
+      description: '微信快捷登录一键授权；未勾选协议提示与登录加载态',
       links: ['discover-guest', 'publish-return', 'profile-loggedin'],
-      edgeCases: ['空手机号', '格式错误', '未勾选协议', '验证码错误', '重发倒计时', '提交加载中'],
+      edgeCases: ['未勾选协议', '登录加载中'],
     },
     {
       id: 'publish-return',

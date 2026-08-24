@@ -3,15 +3,14 @@
  * 创建基于 v2.1.0
  * 修改基于 v2.1.0
  */
-WireframeVue.defineScreen('publish-guard', ({ ref }) => ({
+WireframeVue.defineScreen('publish-guard', () => ({
   setup() {
     const tabs = [
       { label: '发现', to: 'discover-guest' },
       { label: '发布', to: 'publish-guard' },
       { label: '我的', to: 'profile-guest' },
     ]
-    const guardOpen = ref(true)
-    return { tabs, guardOpen }
+    return { tabs }
   },
   template: /*html*/ `
     <WfMobileShell class="publish-guard__shell" :tabs="tabs" active-id="publish-guard">
@@ -24,6 +23,16 @@ WireframeVue.defineScreen('publish-guard', ({ ref }) => ({
           subtitle="登录后即可发布"
           subtitle-id="publish-guard-subtitle"
         ></WfPageHeader>
+        <WfCard id="publish-guard-modal" class="publish-guard__prompt">
+          <WfColumn :gap="8">
+            <WfHeading id="publish-guard-prompt-title" class="publish-guard__prompt-title" :level="2">登录后才能发布</WfHeading>
+            <WfText class="publish-guard__prompt-text">发布钓点需要标识发布者。登录成功后会自动回到本页，已填内容不会丢失。</WfText>
+            <WfRow id="publish-guard-prompt-actions" class="publish-guard__prompt-actions" :gap="8">
+              <WfButton id="publish-guard-browse" to="discover-guest">先逛逛</WfButton>
+              <WfButton id="publish-guard-go-login" variant="primary" to="login-phone">去登录</WfButton>
+            </WfRow>
+          </WfColumn>
+        </WfCard>
         <WfColumn id="publish-guard-form" class="publish-guard__form is-disabled" :gap="12" aria-disabled="true">
           <WfFormField label="名称" for="publish-guard-name">
             <WfTextInput id="publish-guard-name" placeholder="例如：青龙湖东岸浅滩" disabled></WfTextInput>
@@ -44,16 +53,6 @@ WireframeVue.defineScreen('publish-guard', ({ ref }) => ({
             提交发布
           </WfButton>
         </WfColumn>
-        <WfButton id="publish-guard-reopen" class="publish-guard__reopen" @click="guardOpen = true">
-          重新演示拦截弹层
-        </WfButton>
-        <WfModal id="publish-guard-modal" :open="guardOpen" title="登录后才能发布" @close="guardOpen = false">
-          <WfText>发布钓点需要标识发布者。登录成功后会自动回到本页，已填内容不会丢失。</WfText>
-          <template #actions>
-            <WfButton id="publish-guard-browse" to="discover-guest">先逛逛</WfButton>
-            <WfButton id="publish-guard-go-login" variant="primary" to="login-phone">去登录</WfButton>
-          </template>
-        </WfModal>
       </WfColumn>
     </WfMobileShell>
   `,
