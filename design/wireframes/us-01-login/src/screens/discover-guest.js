@@ -23,7 +23,6 @@ WireframeVue.defineScreen('discover-guest', ({ ref }) => ({
       <WfColumn id="discover-guest-page" class="discover-guest__page" :gap="12" :style="{ padding: '16px' }">
         <WfRow id="discover-guest-topbar" class="discover-guest__topbar" align-items="center" justify-content="space-between">
           <WfHeading id="discover-guest-brand" class="discover-guest__brand" :level="1">钓点</WfHeading>
-          <WfButton id="discover-guest-login" class="discover-guest__login" to="login-phone">登录</WfButton>
         </WfRow>
         <WfText id="discover-guest-slogan" class="discover-guest__slogan">分享钓点，共享钓鱼快乐</WfText>
         <WfCard
@@ -39,12 +38,6 @@ WireframeVue.defineScreen('discover-guest', ({ ref }) => ({
             <WfText class="discover-guest__spot-meta">{{ spot.meta }}</WfText>
           </WfColumn>
         </WfCard>
-        <WfText id="discover-guest-guest-hint" class="discover-guest__guest-hint">
-          当前为访客模式，可浏览钓点；登录后即可发布
-        </WfText>
-        <WfButton id="discover-guest-publish" class="discover-guest__publish" variant="primary" to="publish-guard">
-          发布钓点
-        </WfButton>
       </WfColumn>
     </WfMobileShell>
   `,

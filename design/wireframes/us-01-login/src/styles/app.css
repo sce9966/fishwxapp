@@ -45,7 +45,6 @@
 }
 
 .discover-guest__slogan,
-.discover-guest__guest-hint,
 .discover-guest__spot-address,
 .discover-guest__spot-meta {
   color: var(--wf-500, #737373);
@@ -57,34 +56,28 @@
   font-size: 15px;
 }
 
-/* 登录页 */
-.login-phone__back,
-.login-code__back {
-  align-self: flex-start;
+/* 登录页：导航栏 */
+.login-phone__navbar {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--wf-200, #d9d9d9);
 }
 
-.login-phone__title,
-.login-code__title,
-.session-expired__title {
+.login-phone__nav-title {
+  margin: 0;
+  font-size: 16px;
+}
+
+.login-phone__title {
   margin: 0;
 }
 
 .login-phone__slogan,
-.login-code__sent-to,
-.login-code__demo-hint,
+.login-phone__sent-to,
 .login-phone__note,
 .profile-guest__note,
-.profile-guest__hint,
-.session-expired__description,
-.session-expired__blocked-hint,
-.session-expired__blocked-text {
+.profile-guest__hint {
   color: var(--wf-500, #737373);
   font-size: 13px;
-}
-
-.login-phone__agreement-error {
-  color: var(--wf-700, #3d3d3d);
-  font-size: 12px;
 }
 
 /* 发布拦截：不可用表单视觉 */
@@ -110,6 +103,14 @@
   font-size: 13px;
 }
 
+/* 退出登录：底部居中占满一行 */
+.profile-loggedin__logout-bar {
+  margin-top: auto;
+  padding-top: 16px;
+}
+
 .profile-loggedin__logout {
-  align-self: center;
+  display: block;
+  width: 100%;
+  text-align: center;
 }

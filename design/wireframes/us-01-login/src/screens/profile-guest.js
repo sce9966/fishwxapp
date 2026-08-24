@@ -23,9 +23,6 @@ WireframeVue.defineScreen('profile-guest', () => ({
               <WfText class="profile-guest__hint">登录后可发布钓点、管理我的发布</WfText>
             </WfColumn>
           </WfRow>
-          <WfButton id="profile-guest-login" class="profile-guest__login" variant="primary" to="login-phone">
-            手机号登录
-          </WfButton>
         </WfCard>
         <WfCell
           id="profile-guest-my-spots"
@@ -33,9 +30,7 @@ WireframeVue.defineScreen('profile-guest', () => ({
           title="我的发布"
           subtitle="登录后查看"
           to="login-phone"
-        >
-          <WfBadge>需登录</WfBadge>
-        </WfCell>
+        ></WfCell>
         <WfCell
           id="profile-guest-about"
           class="profile-guest__about"

@@ -71,14 +71,16 @@ WireframeVue.defineScreen('profile-loggedin', ({ onUnmounted, ref }) => ({
           title="关于钓点"
           subtitle="分享钓点，共享钓鱼快乐"
         ></WfCell>
-        <WfButton
-          v-if="!exited"
-          id="profile-loggedin-logout"
-          class="profile-loggedin__logout"
-          @click="logoutConfirm = true"
-        >
-          退出登录
-        </WfButton>
+        <WfBox id="profile-loggedin-logout-bar" class="profile-loggedin__logout-bar">
+          <WfButton
+            v-if="!exited"
+            id="profile-loggedin-logout"
+            class="profile-loggedin__logout"
+            @click="logoutConfirm = true"
+          >
+            退出登录
+          </WfButton>
+        </WfBox>
         <WfConfirmDialog
           id="profile-loggedin-logout-dialog"
           :open="logoutConfirm"

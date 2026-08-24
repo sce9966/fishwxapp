@@ -79,13 +79,6 @@ WireframeVue.defineScreen('publish-return', ({ onMounted, onUnmounted, ref }) =>
         <WfButton id="publish-return-submit" class="publish-return__submit" variant="primary" @click="submit">
           提交发布
         </WfButton>
-        <WfCell
-          id="publish-return-expire-demo"
-          class="publish-return__expire-demo"
-          title="模拟会话过期"
-          subtitle="演示提交时会话失效的拦截提示"
-          to="session-expired"
-        ></WfCell>
         <WfLoadingOverlay :open="submitting" label="发布中"></WfLoadingOverlay>
         <WfToast :open="welcomeToast" label="登录成功，已回到发布"></WfToast>
         <WfToast :open="doneToast" label="已发布（演示）"></WfToast>
