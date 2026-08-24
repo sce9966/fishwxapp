@@ -84,14 +84,26 @@
   font-size: 12px;
 }
 
-/* 发布拦截：页面内提示 + 不可用表单视觉 */
+/* 发布拦截：未登录公共页 */
+.publish-guard__title,
 .publish-guard__prompt-title {
   margin: 0;
 }
 
-.publish-guard__form.is-disabled {
-  opacity: 0.45;
-  pointer-events: none;
+.publish-guard__subtitle,
+.publish-guard__prompt-text,
+.publish-guard__note {
+  color: var(--wf-500, #737373);
+  font-size: 13px;
+  text-align: center;
+}
+
+.publish-guard__note {
+  text-align: left;
+}
+
+.publish-guard__prompt-text {
+  text-align: left;
 }
 
 /* 个人区 */

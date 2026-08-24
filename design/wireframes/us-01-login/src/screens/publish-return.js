@@ -57,7 +57,7 @@ WireframeVue.defineScreen('publish-return', ({ onMounted, onUnmounted, ref }) =>
           class="publish-return__header"
           title="发布钓点"
           title-id="publish-return-title"
-          subtitle="登录成功，已回到发布流程，已填内容保留"
+          subtitle="已登录 · 可填写并提交"
           subtitle-id="publish-return-subtitle"
         ></WfPageHeader>
         <WfFormField label="名称" for="publish-return-name">
